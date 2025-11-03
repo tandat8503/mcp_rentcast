@@ -2,6 +2,10 @@
 
 A Model Context Protocol (MCP) server that provides access to Rentcast Real Estate API data through a standardized interface. This server enables AI assistants and applications to retrieve comprehensive real estate information including property details, market analysis, rent estimates, and property valuations.
 
+<a href="https://glama.ai/mcp/servers/@tandat8503/mcp_rentcast">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@tandat8503/mcp_rentcast/badge" alt="Rentcast Server MCP server" />
+</a>
+
 ## ✨ Features
 
 - **🔍 Property Search**: Search properties with filters (city, state, bedrooms, bathrooms, etc.)
